@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blind-spot": {
+      "type": "http",
+      "url": "https://telegram-news-graph.vercel.app/api/mcp"
+    }
+  }
+}
