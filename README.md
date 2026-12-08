@@ -9,6 +9,12 @@ The Blind Spot reads real posts from dozens of Telegram news channels, groups th
 - **A connector** to The Blind Spot's public, read-only MCP server (`blind-spot`). No account or key is needed.
 - **A skill** that teaches Claude how to use the graph: find the story, read it across its whole life, compare coverage by side, and cite the post behind each claim.
 
+## Install
+
+```
+/plugin install the-blind-spot --marketplace the-blind-spot/the-blind-spot
+```
+
 ## Try asking
 
 - "What are the biggest stories right now?"

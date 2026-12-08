@@ -14,5 +14,6 @@
     "research",
     "mcp"
   ],
-  "privacyPolicyUrl": "https://telegram-news-graph.vercel.app/privacy"
+  "privacyPolicyUrl": "https://telegram-news-graph.vercel.app/privacy",
+  "repository": "https://github.com/the-blind-spot/the-blind-spot"
 }
